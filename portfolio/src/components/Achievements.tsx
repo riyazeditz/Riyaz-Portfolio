@@ -41,7 +41,7 @@ export default function Achievements() {
             <p className="text-muted text-sm mt-2 font-mono">₹ earned in retail sales</p>
           </div>
           <div className="glass rounded-2xl p-6 text-center">
-            <Counter to={3} />
+            <Counter to={5} />
             <p className="text-muted text-sm mt-2 font-mono">Certifications earned</p>
           </div>
           <div className="glass rounded-2xl p-6 text-center">
